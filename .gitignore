@@ -49,5 +49,10 @@ Icon
 
 /site/config/.license
 
+# user
+# ---------------
+content/
+kirby/
+vendor/
 
 
