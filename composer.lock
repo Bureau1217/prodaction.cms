@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "05e095bea45f64fa8882116e99878358",
+    "content-hash": "eb0694a16fcf0605274d5b61c77fef8c",
     "packages": [
         {
             "name": "christian-riesen/base32",
@@ -529,6 +529,73 @@
                 }
             ],
             "time": "2020-12-28T12:54:39+00:00"
+        },
+        {
+            "name": "getkirby/kql",
+            "version": "4.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/getkirby/kql.git",
+                "reference": "5aaf750eb2c9309209fb7374ead04682a9d11c66"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/getkirby/kql/zipball/5aaf750eb2c9309209fb7374ead04682a9d11c66",
+                "reference": "5aaf750eb2c9309209fb7374ead04682a9d11c66",
+                "shasum": ""
+            },
+            "require": {
+                "getkirby/cms": "^6.0",
+                "getkirby/composer-installer": "^1.2.1",
+                "php": "~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0"
+            },
+            "type": "kirby-plugin",
+            "extra": {
+                "installer-name": "kql",
+                "kirby-cms-path": false
+            },
+            "autoload": {
+                "psr-4": {
+                    "Kirby\\Kql\\": "src/Kql/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Bastian Allgeier",
+                    "email": "bastian@getkirby.com"
+                },
+                {
+                    "name": "Nico Hoffmann",
+                    "email": "nico@getkirby.com"
+                }
+            ],
+            "description": "Kirby Query Language",
+            "homepage": "https://getkirby.com",
+            "keywords": [
+                "api",
+                "cms",
+                "headless",
+                "json",
+                "kirby",
+                "query"
+            ],
+            "support": {
+                "email": "support@getkirby.com",
+                "forum": "https://forum.getkirby.com",
+                "issues": "https://github.com/getkirby/kql/issues",
+                "source": "https://github.com/getkirby/kql"
+            },
+            "funding": [
+                {
+                    "url": "https://getkirby.com/buy",
+                    "type": "custom"
+                }
+            ],
+            "time": "2026-12-07T10:31:30+00:00"
         },
         {
             "name": "laminas/laminas-escaper",

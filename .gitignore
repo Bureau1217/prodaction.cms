@@ -56,3 +56,9 @@ kirby/
 vendor/
 
 
+
+# Plugins installés via composer
+/site/plugins/kql/
+
+# Secrets locaux (token API)
+/site/config/env.php
