@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f1dd4cfac12bdd5c24efd72d7983bf82",
+    "content-hash": "05e095bea45f64fa8882116e99878358",
     "packages": [
         {
             "name": "christian-riesen/base32",
@@ -1371,7 +1371,60 @@
             "time": "2026-12-10T09:57:53+00:00"
         }
     ],
-    "packages-dev": [],
+    "packages-dev": [
+        {
+            "name": "bnomei/kirby-schema",
+            "version": "v6.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/bnomei/kirby-schema.git",
+                "reference": "ca74f10ca2b671b02cddc52ffeba671148a822b7"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/bnomei/kirby-schema/zipball/ca74f10ca2b671b02cddc52ffeba671148a822b7",
+                "reference": "ca74f10ca2b671b02cddc52ffeba671148a822b7",
+                "shasum": ""
+            },
+            "type": "library",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Bruno Meilick",
+                    "email": "b@bnomei.com"
+                }
+            ],
+            "description": "JSON schemas for editor autocompletion and validation of Kirby CMS blueprint YAML",
+            "homepage": "https://github.com/bnomei/kirby-schema",
+            "keywords": [
+                "autocompletion",
+                "blueprint",
+                "json-schema",
+                "kirby",
+                "kirby-cms",
+                "validation",
+                "yaml"
+            ],
+            "support": {
+                "issues": "https://github.com/bnomei/kirby-schema/issues",
+                "source": "https://github.com/bnomei/kirby-schema/tree/v6.0.1"
+            },
+            "funding": [
+                {
+                    "url": "https://www.buymeacoffee.com/bnomei",
+                    "type": "buy_me_a_coffee"
+                },
+                {
+                    "url": "https://github.com/bnomei",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-14T09:12:37+00:00"
+        }
+    ],
     "aliases": [],
     "minimum-stability": "stable",
     "stability-flags": {},

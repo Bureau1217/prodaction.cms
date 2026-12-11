@@ -1,0 +1,15 @@
+name: Formulaire
+icon: email
+preview: fields
+wysiwyg: true
+
+fields:
+  title:
+    label: Titre
+    type: text
+    required: false
+
+  info:
+    label: Information
+    type: info
+    text: Ce block permet d'afficher le formulaire côté client.

@@ -1,20 +1,15 @@
 title: Default Page
 
-fields:
-  text:
-    type: textarea
-    size: huge
-  pages:
-    type: pagelist
-    templates: default
-  files:
-    type: filelist
+options:
+  delete: false
 
-columns:
-  - width: 2/3
-    fields:
+fields:
+  content:
+    label: Contenu
+    type: blocks
+    fieldsets:
+      - links-of-page
+      - list-of-entities
       - text
-  - width: 1/3
-    fields:
-      - pages
-      - files
+      - form
+      - expense-report-access

@@ -1,0 +1,33 @@
+name: Liste d'entités
+help: Liste de personnes, d'associations ou d'entreprises
+icon: users
+preview: fields
+wysiwyg: true
+
+fields:
+  title:
+    label: Titre
+    type: text
+    required: false
+
+  entities:
+    label: Personnes
+    type: structure
+    fields:
+      firstname:
+        label: Prénom
+        type: text
+      lastname:
+        label: Nom
+        type: text
+      internal_link:
+        label: Lien interne
+        type: pages
+        required: false
+        max: 1
+        multiple: false
+        query: site.index
+      external_link:
+        label: Lien externe
+        type: url
+        required: false

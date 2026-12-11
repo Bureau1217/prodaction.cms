@@ -1,0 +1,37 @@
+name: Liens vers des pages
+icon: url
+preview: fields
+wysiwyg: true
+
+fields:
+  title:
+    width: 3/4
+    label: Titre
+    type: text
+    required: false
+  view:
+    width: 1/4
+    label: Vue
+    type: toggles
+    required: true
+    default: list
+    options:
+      list: Liste
+      cards: Cartes
+      text: Texte
+
+  links:
+    label: Liens
+    type: pages
+    required: true
+    min: 1
+    query: site.index
+
+
+  more:
+    label: Lien pour aller plus loin
+    type: pages
+    required: false
+    max: 1
+    multiple: false
+    query: site.index

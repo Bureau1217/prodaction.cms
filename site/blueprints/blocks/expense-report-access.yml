@@ -1,0 +1,23 @@
+name: Accès outil notes de frais
+icon: url
+preview: fields
+wysiwyg: true
+
+fields:
+  info:
+    label: Information
+    type: info
+    text: Afficher l'accès à l'outil de notes de frais côté client.
+
+  title:
+    label: Titre
+    type: text
+    required: false
+
+  platform_link:
+    label: Lien vers la plateforme
+    type: url
+
+  access_request_link:
+    label: Lien demande d'accès
+    type: url
