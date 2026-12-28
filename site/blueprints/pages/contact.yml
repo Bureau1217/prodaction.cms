@@ -1,0 +1,51 @@
+title: Contact
+icon: email
+
+image:
+  ratio: 3/2
+
+columns:
+  - width: 2/3
+    fields:
+      contacts:
+        label: Coordonnées
+        type: structure
+        fields:
+          label:
+            label: Libellé
+            type: text
+            required: true
+            help: Ex. Adresse, Horaires, Fundraising & diffusion.
+          value:
+            label: Valeur
+            type: textarea
+            buttons: false
+            size: small
+            required: true
+            help: Une ligne par retour à la ligne.
+          is_name:
+            label: C’est une personne
+            type: toggle
+            width: 1/2
+            text:
+              - Non
+              - Oui, afficher en grand
+          email:
+            label: E-mail
+            type: email
+            width: 1/2
+            when:
+              is_name: true
+  - width: 1/3
+    fields:
+      note: fields/note
+      callout_title:
+        label: Titre de l’encart intranet
+        type: text
+        help: Vide, l’encart est masqué. Son bouton utilise le lien intranet du site.
+      callout_text:
+        label: Texte de l’encart intranet
+        type: textarea
+        buttons: false
+        size: small
+      description: fields/description

@@ -1,0 +1,7 @@
+label: Meta description
+type: textarea
+buttons: false
+counter: true
+minlength: 50
+maxlength: 160
+help: Utilisée pour Google meta description et le partage social (og:description). Idéalement entre 120 et 160 caractères, au-delà le texte est tronqué dans les résultats.

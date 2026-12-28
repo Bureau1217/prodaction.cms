@@ -1,0 +1,14 @@
+title: Photo
+accept:
+  mime: image/jpeg, image/png, image/webp, image/avif
+
+fields:
+  alt:
+    label: Description de l’image
+    type: text
+    required: true
+    help: Lue par les lecteurs d’écran. Décrire ce que l’on voit.
+  credit:
+    label: Crédit
+    type: text
+    help: Nom du ou de la photographe, sans « © ».

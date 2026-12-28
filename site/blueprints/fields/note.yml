@@ -1,0 +1,4 @@
+label: Précision
+type: text
+maxlength: 60
+help: Courte ligne à droite du titre, ex. « Tarifs indicatifs, offre sur demande ».

@@ -1,0 +1,51 @@
+title: Accueil
+icon: home
+
+# Vignette dans le Panel : première photo de l’accueil.
+image:
+  query: page.slides.toStructure.first.photo.toFile
+  ratio: 3/2
+  cover: true
+
+options:
+  delete: false
+  changeSlug: false
+  changeStatus: false
+  changeTemplate: false
+
+tabs:
+  stage:
+    label: Photos
+    icon: images
+    fields:
+      slides:
+        label: Photos plein écran
+        type: structure
+        help: La souris les fait défiler de gauche à droite. Sans photo, l’accueil affiche l’onglet « Contenu ».
+        columns:
+          photo:
+            width: 1/4
+          label:
+            width: 3/4
+        fields:
+          photo:
+            label: Photo
+            type: filepicker
+            multiple: false
+            required: true
+            uploads: photo
+          label:
+            label: Étiquette
+            type: text
+            required: true
+            help: Affichée près du curseur, ex. « Ensemble Oro ».
+          is_light:
+            label: Photo claire
+            type: toggle
+            text: Afficher le logo en noir
+  blocks:
+    label: Contenu
+    icon: text
+    fields:
+      content: fields/blocks
+  seo: tabs/seo

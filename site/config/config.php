@@ -10,6 +10,14 @@ $apiToken = getenv('KIRBY_API_TOKEN') ?: ($env['KIRBY_API_TOKEN'] ?? null);
 return [
     'debug' => false,
 
+    // Formats d'image demandés par le site (KQL n'accepte que des noms de preset).
+    'thumbs' => [
+        'presets' => [
+            'panel' => ['width' => 1400, 'quality' => 80],
+            'stage' => ['width' => 2400, 'quality' => 80],
+        ],
+    ],
+
     'kql' => [
         'token' => $apiToken,
     ],

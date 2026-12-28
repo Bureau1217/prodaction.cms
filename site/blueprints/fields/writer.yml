@@ -1,0 +1,19 @@
+label: Texte
+type: writer
+nodes:
+  - paragraph
+  - heading
+headings:
+  - 3
+  - 4
+  - 5
+  - 6
+marks:
+  - link
+  - italic
+  - bold
+  - sub
+  - sup
+  - strike
+  - email
+  - clear

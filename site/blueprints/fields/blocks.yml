@@ -1,0 +1,8 @@
+label: Contenu
+type: blocks
+fieldsets:
+  - links-of-page
+  - list-of-entities
+  - text
+  - form
+  - expense-report-access
