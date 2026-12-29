@@ -15,6 +15,8 @@ return [
         'presets' => [
             'panel' => ['width' => 1400, 'quality' => 80],
             'stage' => ['width' => 2400, 'quality' => 80],
+            // Aperçu dans les réseaux sociaux et messageries (og:image).
+            'share' => ['width' => 1200, 'height' => 630, 'crop' => true, 'quality' => 80],
         ],
     ],
 

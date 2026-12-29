@@ -9,29 +9,12 @@ columns:
         status: listed
         layout: cards
         size: small
-        help: Le menu suit cet ordre. Glisser pour le changer.
-      other_pages:
-        label: Autres pages
-        type: pagelist
-        status: unlisted
-        layout: cards
-        size: small
-      drafts:
-        label: Brouillons
-        type: pagelist
-        status: draft
-        layout: cards
-        size: small
-        blueprints:
-          - index
-          - contact
-          - default
-        help: Créer une page ici, puis changer son statut en « Public » pour l’ajouter au menu.
+        # L'arborescence du site est fixe : on modifie les pages, on n'en ajoute pas.
+        create: false
+        help: L’accueil, puis les pages dans l’ordre du menu. Glisser pour changer l’ordre.
   - width: 1/3
     fields:
-      intranet_url:
-        label: Lien intranet
-        type: url
+      description: fields/description
       email:
         label: E-mail général
         type: email

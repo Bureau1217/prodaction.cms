@@ -15,6 +15,10 @@ columns:
   - width: 2/3
     fields:
       text: fields/writer
+      details_title:
+        label: Titre des détails
+        type: text
+        help: "Ex. « Projets en cours ». Facultatif."
       details:
         label: Détails
         type: structure
@@ -35,7 +39,7 @@ columns:
       meta:
         label: Méta
         type: text
-        help: À droite du nom dans la liste, ex. « Théâtre — Genève » ou « Dès CHF 80.– / h ».
+        help: À droite du nom dans la liste, ex. « Théâtre - Genève » ou « Dès CHF 80.- / h ».
       photos:
         label: Photos
         type: filepicker

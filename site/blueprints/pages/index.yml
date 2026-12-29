@@ -7,6 +7,14 @@ image:
   ratio: 3/2
   cover: true
 
+# Page fixe du site : seules ses fiches s'ajoutent.
+options:
+  create: false
+  delete: false
+  duplicate: false
+  changeStatus: false
+  changeTemplate: false
+
 columns:
   - width: 2/3
     fields:
@@ -21,6 +29,11 @@ columns:
         help: Seules les fiches publiées apparaissent sur le site. Glisser pour changer l’ordre.
   - width: 1/3
     fields:
+      short_title:
+        label: Nom court
+        type: text
+        maxlength: 20
+        help: "Sur mobile, dans la pastille de navigation, ex. « Artistes ». Vide : le titre."
       note: fields/note
       lead:
         label: Chapeau
@@ -42,5 +55,5 @@ columns:
         label: Le bouton mène à
         type: pagepicker
         multiple: false
-        query: site.children
+        query: site.children.listed
       description: fields/description

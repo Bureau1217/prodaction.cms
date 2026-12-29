@@ -4,6 +4,14 @@ icon: email
 image:
   ratio: 3/2
 
+# Page fixe du site.
+options:
+  create: false
+  delete: false
+  duplicate: false
+  changeStatus: false
+  changeTemplate: false
+
 columns:
   - width: 2/3
     fields:
@@ -42,7 +50,7 @@ columns:
       callout_title:
         label: Titre de l’encart intranet
         type: text
-        help: Vide, l’encart est masqué. Son bouton utilise le lien intranet du site.
+        help: Vide, l’encart est masqué. Son bouton mène à l’intranet.
       callout_text:
         label: Texte de l’encart intranet
         type: textarea

@@ -25,7 +25,7 @@ fields:
     type: pages
     required: true
     min: 1
-    query: site.index
+    query: site.index.listed
 
 
   more:
@@ -34,4 +34,4 @@ fields:
     required: false
     max: 1
     multiple: false
-    query: site.index
+    query: site.index.listed

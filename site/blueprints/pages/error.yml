@@ -1,0 +1,17 @@
+title: Page d’erreur
+icon: alert
+
+# Page technique : ni visible ni modifiable dans le Panel.
+# Le site lit son premier block « texte » (app/error.vue).
+options:
+  access: false
+  list: false
+  create: false
+  delete: false
+  duplicate: false
+  changeSlug: false
+  changeStatus: false
+  changeTemplate: false
+
+fields:
+  content: fields/blocks
