@@ -47,6 +47,10 @@ columns:
   - width: 1/3
     fields:
       note: fields/note
+      form_email:
+        label: E-mail qui reçoit les demandes
+        type: email
+        help: Reçoit les messages du formulaire de contact. Vide, ils vont à l’e-mail général du site.
       callout_title:
         label: Titre de l’encart intranet
         type: text
